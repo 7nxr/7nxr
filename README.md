@@ -18,8 +18,8 @@
 
 ## 📊 Stats
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" height="165" />&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=dark&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=7nxr&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" height="165" />&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=7nxr&layout=compact&theme=dark&hide_border=true" alt="Top Languages" height="165" />
 </p>
 
 ---
