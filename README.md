@@ -16,14 +16,6 @@
 
 ---
 
-## 📊 Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=7nxr&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" height="165" />&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=7nxr&layout=compact&theme=dark&hide_border=true" alt="Top Languages" height="165" />
-</p>
-
----
-
 ## 📫 Contato
 [![Discord](https://img.shields.io/badge/Discord-7nxr-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/972511140141760542)
 
