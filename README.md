@@ -1,23 +1,34 @@
-# Olá, eu sou Rafael (7nxr) 👋
-### Minecraft Plugin Developer | Java
+<h1 align="center">Hi 👋, I'm 7nxr</h1>
 
----
-
-## 🛠️ Tech & Tools
-<p align="left">
-  <img src="https://deviconapi.vercel.app/java?theme=dark&size=40" alt="Java" />&nbsp;
-  <img src="https://deviconapi.vercel.app/python?theme=dark&size=40" alt="Python" />&nbsp;
-  <img src="https://deviconapi.vercel.app/mongodb?theme=dark&size=40" alt="MongoDB" />&nbsp;
-  <img src="https://deviconapi.vercel.app/redis?theme=dark&size=40" alt="Redis" />&nbsp;
-  <img src="https://deviconapi.vercel.app/gradle?theme=dark&size=40" alt="Gradle" />&nbsp;
-  <img src="https://deviconapi.vercel.app/git?theme=dark&size=40" alt="Git" />&nbsp;
-  <img src="https://deviconapi.vercel.app/github?theme=dark&size=40" alt="GitHub" />
+<p align="center">
+  <b>Desenvolvedor de bots para Discord</b><br>
+  <i>Discord bot developer</i>
 </p>
 
 ---
 
-## 📫 Contato
-[![Discord](https://img.shields.io/badge/Discord-7nxr-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/972511140141760542)
+## 🟣 Sobre mim · About me
+
+🤖 Desenvolvo bots focados em **moderação**, **sistemas de atendimento** e **integrações com APIs**<br>
+<sub><i>I build bots focused on moderation, support systems and API integrations</i></sub>
+
+☕ Estudando **Java** para desenvolver plugins e outros sistemas<br>
+<sub><i>Studying Java to build plugins and other systems</i></sub>
 
 ---
-Obrigado pela visita! Se quiser trocar uma ideia sobre algum projeto, chama no Discord 😊
+
+## 💻 Tech Stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,py,discordjs,nodejs,git,github&theme=dark" alt="TypeScript, JavaScript, Python, discord.js, Node.js, Git, GitHub" />
+  </a>
+</p>
+
+---
+
+## 📫 Contato · Contact
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Discord-7nyz.-3C096C?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: 7nyz." />
+</p>
