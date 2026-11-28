@@ -9,8 +9,8 @@
 
 ## 🟣 Sobre mim · About me
 
-🤖 Desenvolvo bots focados em **moderação**, **sistemas de atendimento** e **integrações com APIs**<br>
-<sub><i>I build bots focused on moderation, support systems and API integrations</i></sub>
+🤖 Desenvolvo bots focados em **moderação**, **sistemas de atendimento**, **integrações com APIs** e mais<br>
+<sub><i>I build bots focused on moderation, support systems and API integrations and more</i></sub>
 
 ☕ Estudando **Java** para desenvolver plugins e outros sistemas<br>
 <sub><i>Studying Java to build plugins and other systems</i></sub>
